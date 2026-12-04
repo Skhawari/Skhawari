@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://skhawari.github.io/"><img src="https://img.shields.io/badge/Portfolio-3968DF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://skhawari.github.io/"><img src="https://img.shields.io/badge/Portfolio-3968DF?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sajjad-khawari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://diglib.eg.org/items/5a3a176b-a519-4bfc-8adc-2e21b8785c49"><img src="https://img.shields.io/badge/Publication-VCBM_2026-2F4A80?style=for-the-badge" alt="Publication"></a>
   <a href="mailto:s.khawari@fu-berlin.de"><img src="https://img.shields.io/badge/Email-151D2E?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
