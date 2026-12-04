@@ -24,11 +24,11 @@
     <path d="M855 96c56 49 103 63 141 49 51-19 87-62 156-37"/>
   </g>
   <g fill="url(#blue)">
-    <circle cx="913" cy="67" r="9"/>
-    <circle cx="1044" cy="80" r="11"/>
-    <circle cx="981" cy="144" r="14"/>
-    <circle cx="1080" cy="187" r="8"/>
-    <circle cx="932" cy="224" r="10"/>
-    <circle cx="1144" cy="112" r="6"/>
+    <circle cx="913" cy="67" r="9"><animate attributeName="opacity" values="1;0.35;1" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1044" cy="80" r="11"><animate attributeName="opacity" values="1;0.35;1" dur="4s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="981" cy="144" r="14"><animate attributeName="opacity" values="1;0.35;1" dur="4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="187" r="8"><animate attributeName="opacity" values="1;0.35;1" dur="4s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="932" cy="224" r="10"><animate attributeName="opacity" values="1;0.35;1" dur="4s" begin="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1144" cy="112" r="6"><animate attributeName="opacity" values="1;0.35;1" dur="4s" begin="3.0s" repeatCount="indefinite"/></circle>
   </g>
 </svg>
