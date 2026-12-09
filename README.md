@@ -23,6 +23,7 @@ I'm an **M.Sc. Bioinformatics student at Freie Universität Berlin**, working wh
 
 | Year | Highlight |
 | :--- | :--- |
+| **2026** | 🥇 MedTech Hackathon Magdeburg: first place |
 | **2026** | 🥇 [Samsung Solve for Tomorrow](https://news.samsung.com/de/tech-for-life-geht-in-die-impact-phase-die-3-gewinnerteams-von-solve-for-tomorrow-arbeiten-an-ihren-ideen): Cancer EarlySignal was one of three winning teams in Germany |
 | **2026** | 📄 Co-author of a peer-reviewed short paper at VCBM 2026 |
 | **2026** | 🌱 [Startup Discovery Lab](https://founders-stimulate.ovgu.de/en/event), Forschungscampus STIMULATE |
